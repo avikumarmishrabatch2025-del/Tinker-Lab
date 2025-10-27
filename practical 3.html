@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SIT Nagpur - Sports Registration Form</title>
+  <style>
+    body {
+      background: url("sit.jpg") no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      color: white;
+      position: relative;
+    }
+    .form-box {
+      background: rgba(0, 0, 0, 0.7); /* transparent black box */
+      padding: 20px;
+      border-radius: 10px;
+      width: 700px;
+      margin: 40px auto;
+      position: relative;
+      z-index: 1;
+    }
+    table {
+      width: 100%;
+    }
+    input, select, textarea {
+      padding: 6px;
+      border-radius: 5px;
+      border: none;
+    }
+    input[type="file"] {
+      background: white;
+      color: black;
+      padding: 6px;
+      border-radius: 5px;
+    }
+    input[type="submit"] {
+      background: #ffcc00;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      padding: 10px 20px;
+    }
+    input[type="submit"]:hover {
+      background: #ffaa00;
+    }		1
+    h1 {
+      color: #ffcc00;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="form-box">
+ <form action="thankyou.html" method="post" enctype="multipart/form-data">
+  <table cellpadding="8">
+  
+  <tr>
+   <td colspan="2">
+     <h1>SIT Nagpur - Sports Registration Form</h1>
+   </td>
+  </tr>
+
+  <tr>
+    <td>Full Name :</td>
+    <td><input type="text" size="40" required/></td>
+  </tr>
+
+  <tr>
+    <td>PRN :</td>
+    <td><input type="text" size="40" required/></td>
+  </tr>
+
+  <tr>
+    <td>Email :</td>
+    <td><input type="email" size="40" required/></td>
+  </tr>
+  
+  <tr>
+    <td>Mobile No. :</td>
+    <td>
+      <input type="text" size="3" value="+91" /> -
+      <input type="text" size="32" required/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td>Year :</td>
+    <td>
+      <select required>
+        <option value="">-- Select Year --</option>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+      </select>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Choose Sport :</td>
+    <td>
+      <select required>
+        <option value="">-- Select Sport --</option>
+        <option>Cricket</option>
+        <option>Football</option>
+        <option>Basketball</option>
+        <option>Badminton</option>
+        <option>Volleyball</option>
+        <option>Other</option>
+      </select>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Gender :</td>
+    <td>
+      <input type="radio" name="gender" required/> Male
+      <input type="radio" name="gender"/> Female
+    </td>
+  </tr>
+
+  <tr>
+    <td>Upload Image :</td>
+    <td><input type="file" name="studentImage" accept="image/*" required/></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2" align="center">
+    	<input type="submit" value="Register"/>
+    </td>
+  </tr>
+  
+  </table>
+ </form>
+</div>
+
+</body>
+</html>
+
